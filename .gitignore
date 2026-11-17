@@ -9,3 +9,10 @@ build/
 
 # Real API keys (see AbroadyExplorer/AbroadyExplorer/Secrets.example.swift)
 AbroadyExplorer/AbroadyExplorer/Secrets.swift
+
+# Secrets and local config
+*.env
+.env
+GoogleService-Info.plist
+*.p12
+*.mobileprovision
